@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Calendar UI\\x64\\Debug\\Functions.obj",
+            "outputs": [
+                "Calendar UI\\x64\\Debug\\Functions.cpp.obj.dt.module.json",
+                "Calendar UI\\x64\\Debug\\Functions.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

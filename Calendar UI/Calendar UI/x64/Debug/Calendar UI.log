@@ -1,0 +1,1 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\NuGet\18.0\Microsoft.NuGet.targets(198,5): error : No targets could be found in the assets file. Make sure you have "RuntimeIdentifiers" property in your project file.

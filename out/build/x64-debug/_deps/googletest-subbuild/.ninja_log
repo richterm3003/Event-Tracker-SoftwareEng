@@ -1,0 +1,21 @@
+# ninja log v7
+4	98	8177776560351296	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	de62149211c9844b
+4	98	8177776560351296	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	de62149211c9844b
+123	1410	8177776573543426	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a00cb3a44fe7ce96
+123	1410	8177776573543426	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a00cb3a44fe7ce96
+1411	1496	8177776574405074	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	783e27401df9bae1
+1411	1496	8177776574405074	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	783e27401df9bae1
+1497	1583	8177776575219685	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	2da729fd810a276a
+1497	1583	8177776575219685	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	2da729fd810a276a
+1583	1670	8177776576006828	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	68508db7e393463a
+1583	1670	8177776576006828	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	68508db7e393463a
+1671	1760	8177776576964514	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	8700debf04cc8bf7
+1671	1760	8177776576964514	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	8700debf04cc8bf7
+1761	1872	8177776578159775	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	27a9270d95236628
+1761	1872	8177776578159775	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	27a9270d95236628
+1873	1979	8177776579187047	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	11d89bb171f5369d
+1873	1979	8177776579187047	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	11d89bb171f5369d
+1979	2096	8177776580383633	CMakeFiles/googletest-populate-complete	5f6419c8c24bbf26
+1979	2096	8177776580383633	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	5f6419c8c24bbf26
+1979	2096	8177776580383633	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	5f6419c8c24bbf26
+1979	2096	8177776580383633	C:/Users/bastj8645/source/repos/Event-Tracker-SoftwareEng/out/build/x64-debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	5f6419c8c24bbf26

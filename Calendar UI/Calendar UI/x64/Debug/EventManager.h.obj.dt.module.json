@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Calendar UI\\x64\\Debug\\EventManager.obj",
+            "outputs": [
+                "Calendar UI\\x64\\Debug\\EventManager.h.obj.dt.module.json",
+                "Calendar UI\\x64\\Debug\\EventManager.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

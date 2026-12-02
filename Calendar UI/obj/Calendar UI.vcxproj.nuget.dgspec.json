@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\bastj8645\\source\\repos\\Event-Tracker-SoftwareEng\\Calendar UI\\Calendar UI.vcxproj": {}
+  },
+  "projects": {
+    "C:\\Users\\bastj8645\\source\\repos\\Event-Tracker-SoftwareEng\\Calendar UI\\Calendar UI.vcxproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\bastj8645\\source\\repos\\Event-Tracker-SoftwareEng\\Calendar UI\\Calendar UI.vcxproj",
+        "projectPath": "C:\\Users\\bastj8645\\source\\repos\\Event-Tracker-SoftwareEng\\Calendar UI\\Calendar UI.vcxproj",
+        "packagesPath": "C:\\Users\\bastj8645\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\bastj8645\\source\\repos\\Event-Tracker-SoftwareEng\\Calendar UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\bastj8645\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        }
+      }
+    }
+  }
+}

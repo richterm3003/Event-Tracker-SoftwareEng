@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Calendar UI\\x64\\Debug\\MyForm.obj",
+            "outputs": [
+                "Calendar UI\\x64\\Debug\\MyForm.cpp.obj.dt.module.json",
+                "Calendar UI\\x64\\Debug\\MyForm.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
