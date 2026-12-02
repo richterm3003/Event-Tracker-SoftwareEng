@@ -20,6 +20,7 @@ extern vector<string> monthsFeb;
 extern vector<Event> events;
 
 bool validateDate(string month, string day, string year);
+bool checkEventOverlap(string month, string day, string year, string time);
 void createEvent();
 void listEvents();
 void sortDates();

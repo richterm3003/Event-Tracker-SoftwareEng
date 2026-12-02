@@ -76,6 +76,24 @@ bool validateDate(string month, string day, string year) {
     return true;
 }
 
+bool checkEventOverlap(string month, string day, string year, string time) {
+    for (const auto& event : events) {
+
+        // Checks whether the date and time match an existing event
+        if (event.month == month && event.day == day && event.year == year && event.time == time) {
+
+            cout << "\nERROR: This event overlaps with an existing event!" << endl;
+            cout << "Existing event: " << event.name << endl;
+            cout << "Date: " << event.date << endl;
+            cout << "Time: " << event.time << endl;
+
+            return true;
+        }
+    }
+
+    return false;
+}
+
 void createEvent()
 { 
     std::cout << "Enter the event name: ";
@@ -98,6 +116,14 @@ void createEvent()
     std::cout << "Enter the event time in military format (HH:MM): ";
     string eventTime;
     cin >> eventTime;
+
+    // Check for event overlap and prompt for a new time if there is an overlap
+    while (checkEventOverlap(month, day, year, eventTime)) {
+        std::cout << "Enter the event time in military format (HH:MM): ";
+        cin >> eventTime;
+        checkEventOverlap(month, day, year, eventTime);
+    }
+
     cout << "Enter the event description: ";
     string eventDescription;
     cin.ignore();
