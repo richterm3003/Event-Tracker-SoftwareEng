@@ -10,6 +10,8 @@ struct Event {
     string year;
     string time;
     string description;
+    string color = "blank";
+    string colorName;
 };
 extern vector<string> months31;
 extern vector<string> months30;
@@ -25,5 +27,7 @@ void editEvent();
 void sortNames();
 void sortEvents();
 void mainMenu();
+void sortColors();
+string colorCode(string text, string color);
 string shortenDescription(string description);
 string toLowerCase(string str);

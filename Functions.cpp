@@ -101,8 +101,21 @@ void createEvent()
     string eventDescription;
     cin.ignore();
     getline(cin, eventDescription);
+    cout << "Color code event? ('Red', 'Yellow', 'Blue', 'Green', 'No')";
+    string eventColor;
+    string eventColorName;
+    cin >> eventColor;
+    if(toLowerCase(eventColor) != "no") {
+        cout << "color coding";
+        eventColor = colorCode(eventName, eventColor); 
+        eventColorName = eventColor;
+    }
+    else {
+        eventColor = "Blank";
+        eventColorName = "Blank";
+    }
     std::cout << "Event '" << eventName << "' has been created." << std::endl;
-    events.push_back({eventName, eventDate, eventDay, eventMonth, eventYear, eventTime, eventDescription});
+    events.push_back({eventName, eventDate, eventDay, eventMonth, eventYear, eventTime, eventDescription, eventColor, eventColorName});
     mainMenu();
 }
 void listEvents()
@@ -115,7 +128,12 @@ void listEvents()
     {
         for (const auto& event : events)
         {
+            if(event.color != "blank") {
+             cout << "Event: " << event.color << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
+            }
+            else {
             cout << "Event: " << event.name << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
+            }
         }
     }
     sortEvents();
@@ -170,8 +188,12 @@ bool swapped = true;
             }
             for (const auto& event : events)
             {
-                cout << "Event: " << event.name << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
+            if(event.color != "blank") {
+             cout << "Event: " << event.color << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
             }
+            else {
+            cout << "Event: " << event.name << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
+            }            }
             sortEvents();
         }
 
@@ -187,8 +209,12 @@ void sortNames() {
                     {
                         if(toLowerCase(events[i].name) == lowerCaseEventName)
                         {
-                            cout << "Event: " << events[i].name << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << events[i].description << endl;
-                            found = true;
+                            if(events[i].color != "blank") {
+                            cout << "Event: " << events[i].color << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << shortenDescription(events[i].description) << endl;
+                            }
+                            else {
+                            cout << "Event: " << events[i].name << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << shortenDescription(events[i].description) << endl;
+                            }                            found = true;
                             sortEvents();
                         }
                         
@@ -201,7 +227,7 @@ void sortNames() {
                 }
 void sortEvents() {
 
-        cout << "Sort Events by 'Date' or 'Name'?, 'Edit' an event, 'Delete' an event, or 'Exit' to return to the main menu." << endl;
+        cout << "Sort Events by 'Date', 'Name'? or 'Color', 'Edit' an event, 'Delete' an event, or 'Exit' to return to the main menu." << endl;
         string input;
         cin >> input;
         if(input == "Date" || input == "date")
@@ -213,6 +239,10 @@ void sortEvents() {
         {
             cout << "Sorting events by name..." << endl;
             sortNames();
+        }
+        else if(input == "Color" || input == "color") {
+            cout << "Sorting events by color..." << endl;
+            sortColors();
         }
         else if(input == "Edit" || input == "edit")
         {
@@ -254,11 +284,20 @@ void mainMenu()
 {
     while(events.empty())
     {
-    events.push_back({"Test1", "02/02/2027", "02", "02", "2027", "12:00", "This is a test event."});
-    events.push_back({"Test2", "02/02/2026", "02", "02", "2026", "12:00", "This is another test event."});
-    events.push_back({"Test3", "02/01/2026", "02", "01", "2026", "12:30", "This is a test event to check that the 32 character limit is working for listing events but not for specific search. BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH."});
-    events.push_back({"Test4", "02/01/2026", "02", "01", "2026", "12:00", "This is a fourth test event."});
-    events.push_back({"Test5", "03/01/2026", "03", "01", "2026", "02:30", "This is a fifth test event."});
+    events.push_back({"Test1", "02/02/2027", "02", "02", "2027", "12:00", "This is a test event.", "blank"});
+    events.push_back({"Test2", "02/02/2026", "02", "02", "2026", "12:00", "This is another test event.", "blank"});
+    events.push_back({"Test3", "02/01/2026", "02", "01", "2026", "12:30", "This is a test event to check that the 32 character limit is working for listing events but not for specific search. BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH.", "blank"});
+    events.push_back({"Test4", "02/01/2026", "02", "01", "2026", "12:00", "This is a fourth test event.", "blank"});
+    events.push_back({"Test5", "03/01/2026", "03", "01", "2026", "02:30", "This is a fifth test event.", "blank"});
+    events.push_back({"Test6", "03/01/2026", "03", "01", "2026", "02:30", "This is to test color", "\x1b[41mTest6\x1b[40m", "red"});
+    events.push_back({"Test7", "03/01/2026", "03", "01", "2026", "02:30", "This is to test color.", "\x1b[42mTest7\x1b[40m", "green"});
+    events.push_back({"Test8", "03/01/2026", "03", "01", "2026", "02:30", "This is to test color", "\x1b[44mTest8\x1b[40m", "blue"});
+    events.push_back({"Test9", "03/01/2026", "03", "01", "2026", "02:30", "This is to test color", "\x1b[43mTest9\x1b[40m", "yellow"});
+     string green = "\x1b[42m";
+    string red = "\x1b[41m";
+    string blue = "\x1b[44m";
+    string yellow = "\x1b[43m";
+    string black = "\x1b[40m";
     }
     std::cout << "Type 'Create' to make an event, 'List' to see all events, or 'Exit' to quit." << std::endl;
     std::string input;
@@ -310,9 +349,14 @@ cout << "Enter name of the event to edit: " << endl;
                         {
                             bool finishedEditing = false;
                             while(finishedEditing == false) {
-                            cout << "Event: " << events[i].name << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << events[i].description << endl;
+                            if(events[i].color != "blank") {
+                                cout << "Event: " << events[i].color << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << shortenDescription(events[i].description) << endl;
+                            }
+                            else {
+                                cout << "Event: " << events[i].name << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << shortenDescription(events[i].description) << endl;
+                            }
                             found = true;
-                            cout << "What would you like to edit? ('Name', 'Date', 'Time', 'Description' or 'Done' to finish)" << endl;
+                            cout << "What would you like to edit? ('Name', 'Date', 'Time', 'Description', 'Color' or 'Exit' to finish)" << endl;
                             string editChoice;
                             cin >> editChoice;
                             if(editChoice == "Name" || editChoice == "name") {
@@ -342,7 +386,7 @@ cout << "Enter name of the event to edit: " << endl;
                                 cin >> newTime;
                                 events[i].time = newTime;
                             }
-                            else if (editChoice == "Done" || editChoice == "done") {
+                            else if (editChoice == "Exit" || editChoice == "exit") {
                                 finishedEditing = true;
                                 cout << "Finished editing event." << endl;
                                 listEvents();
@@ -353,6 +397,12 @@ cout << "Enter name of the event to edit: " << endl;
                                 cin.ignore();
                                 getline(cin, newDescription);
                                 events[i].description = newDescription;
+                            }
+                            else if (toLowerCase(editChoice) == "color") {
+                                cout << "Enter new color ('Red', 'Blue', 'Yellow', 'Green'): ";
+                                string enteredColor;
+                                cin >> enteredColor;
+                                events[i].color = colorCode(events[i].name, enteredColor);
                             }
                             else {
                                 cout << "Invalid choice. Try again." << endl;
@@ -408,4 +458,42 @@ string shortenDescription(string description) {
     } else {
         return description;
     }
+}
+string colorCode(string text, string color) {
+    string green = "\x1b[42m";
+    string red = "\x1b[41m";
+    string blue = "\x1b[44m";
+    string yellow = "\x1b[43m";
+    string black = "\x1b[40m";
+    string changedText = text;
+
+    if(toLowerCase(color) == "green") {
+        return green + changedText + black;
+    }
+    if(toLowerCase(color) == "red") {
+        return red + changedText + black;
+    }
+    if(toLowerCase(color) == "blue") {
+        return blue + changedText + black;
+    }
+    if(toLowerCase(color) == "yellow") {
+        return yellow + changedText + black;
+    }
+    else {
+        return changedText;
+    }
+}
+
+void sortColors() {
+cout << "What color would you like to sort by? (Blue, Green, Red, Yellow, Blank)" << endl;
+string colorToSortBy;
+cin >> colorToSortBy;
+    for(int i=0; i < events.size(); i++) {
+        if(toLowerCase(events[i].colorName) == toLowerCase(colorToSortBy)) {
+            cout << "Event: " << events[i].color << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << events[i].description << endl; 
+        }       
+    }
+
+    sortEvents();
+    
 }
