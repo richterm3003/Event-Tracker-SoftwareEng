@@ -1,15 +1,21 @@
 [
 {
   "directory": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\EventTracker_lib.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\EventTracker_lib.dir\\EventTracker.cpp.obj -c \"C:\\Algorithms Class\\Sudoku\\Event-Tracker-SoftwareEng\\EventTracker.cpp\"",
-  "file": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/EventTracker.cpp",
-  "output": "CMakeFiles/EventTracker_lib.dir/EventTracker.cpp.obj"
-},
-{
-  "directory": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/build",
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\EventTracker_lib.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\EventTracker_lib.dir\\Functions.cpp.obj -c \"C:\\Algorithms Class\\Sudoku\\Event-Tracker-SoftwareEng\\Functions.cpp\"",
   "file": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/Functions.cpp",
   "output": "CMakeFiles/EventTracker_lib.dir/Functions.cpp.obj"
+},
+{
+  "directory": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\EventTracker_lib.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\EventTracker_lib.dir\\Auth.cpp.obj -c \"C:\\Algorithms Class\\Sudoku\\Event-Tracker-SoftwareEng\\Auth.cpp\"",
+  "file": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/Auth.cpp",
+  "output": "CMakeFiles/EventTracker_lib.dir/Auth.cpp.obj"
+},
+{
+  "directory": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\EventTracker.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\EventTracker.dir\\EventTracker.cpp.obj -c \"C:\\Algorithms Class\\Sudoku\\Event-Tracker-SoftwareEng\\EventTracker.cpp\"",
+  "file": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/EventTracker.cpp",
+  "output": "CMakeFiles/EventTracker.dir/EventTracker.cpp.obj"
 },
 {
   "directory": "C:/Algorithms Class/Sudoku/Event-Tracker-SoftwareEng/build",

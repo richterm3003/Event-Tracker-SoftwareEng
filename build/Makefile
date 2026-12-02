@@ -184,6 +184,19 @@ EventTracker_lib/fast:
 .PHONY : EventTracker_lib/fast
 
 #=============================================================================
+# Target rules for targets named EventTracker
+
+# Build rule for target.
+EventTracker: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 EventTracker
+.PHONY : EventTracker
+
+# fast build rule for target.
+EventTracker/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker.dir\build.make CMakeFiles/EventTracker.dir/build
+.PHONY : EventTracker/fast
+
+#=============================================================================
 # Target rules for targets named unit_tests
 
 # Build rule for target.
@@ -248,12 +261,36 @@ gtest_main/fast:
 	$(MAKE) $(MAKESILENT) -f _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
+Auth.obj: Auth.cpp.obj
+.PHONY : Auth.obj
+
+# target to build an object file
+Auth.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/Auth.cpp.obj
+.PHONY : Auth.cpp.obj
+
+Auth.i: Auth.cpp.i
+.PHONY : Auth.i
+
+# target to preprocess a source file
+Auth.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/Auth.cpp.i
+.PHONY : Auth.cpp.i
+
+Auth.s: Auth.cpp.s
+.PHONY : Auth.s
+
+# target to generate assembly for a file
+Auth.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/Auth.cpp.s
+.PHONY : Auth.cpp.s
+
 EventTracker.obj: EventTracker.cpp.obj
 .PHONY : EventTracker.obj
 
 # target to build an object file
 EventTracker.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/EventTracker.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker.dir\build.make CMakeFiles/EventTracker.dir/EventTracker.cpp.obj
 .PHONY : EventTracker.cpp.obj
 
 EventTracker.i: EventTracker.cpp.i
@@ -261,7 +298,7 @@ EventTracker.i: EventTracker.cpp.i
 
 # target to preprocess a source file
 EventTracker.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/EventTracker.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker.dir\build.make CMakeFiles/EventTracker.dir/EventTracker.cpp.i
 .PHONY : EventTracker.cpp.i
 
 EventTracker.s: EventTracker.cpp.s
@@ -269,7 +306,7 @@ EventTracker.s: EventTracker.cpp.s
 
 # target to generate assembly for a file
 EventTracker.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker_lib.dir\build.make CMakeFiles/EventTracker_lib.dir/EventTracker.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\EventTracker.dir\build.make CMakeFiles/EventTracker.dir/EventTracker.cpp.s
 .PHONY : EventTracker.cpp.s
 
 EventTrackerTests.obj: EventTrackerTests.cpp.obj
@@ -333,12 +370,16 @@ help:
 	@echo ... list_install_components
 	@echo ... rebuild_cache
 	@echo ... test
+	@echo ... EventTracker
 	@echo ... EventTracker_lib
 	@echo ... gmock
 	@echo ... gmock_main
 	@echo ... gtest
 	@echo ... gtest_main
 	@echo ... unit_tests
+	@echo ... Auth.obj
+	@echo ... Auth.i
+	@echo ... Auth.s
 	@echo ... EventTracker.obj
 	@echo ... EventTracker.i
 	@echo ... EventTracker.s
