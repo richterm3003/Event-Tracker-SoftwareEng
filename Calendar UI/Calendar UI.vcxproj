@@ -134,7 +134,7 @@
   <ItemGroup>
     <ClCompile Include="..\EventTrackerTests.cpp" />
     <ClCompile Include="..\Functions.cpp" />
-    <ClCompile Include="MyForm.cpp" />
+    <ClCompile Include="calendar.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\EventManager.h" />

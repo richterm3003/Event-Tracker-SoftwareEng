@@ -1,2 +1,4 @@
-﻿  EventTrackerTests.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+﻿  calendar.cpp
+C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\calendar.cpp(10,6): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  EventTrackerTests.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
   Calendar UI.vcxproj -> C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\x64\Debug\Calendar UI.exe

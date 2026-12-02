@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Calendar UI\\x64\\Debug\\calendar.obj",
+            "outputs": [
+                "Calendar UI\\x64\\Debug\\calendar.h.obj.dt.module.json",
+                "Calendar UI\\x64\\Debug\\calendar.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
