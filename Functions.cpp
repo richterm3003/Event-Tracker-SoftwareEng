@@ -401,15 +401,24 @@ cout << "Enter name of the event to edit: " << endl;
                                     cin >> newMonth >> newDay >> newYear;
                                     validateDate(newMonth, newDay, newYear);
                                 }
+                                while (checkEventOverlap(newMonth, newDay, newYear, events[i].time)) {
+                                    cout << "Enter new date (MM DD YYYY): " << endl;
+                                    cin >> newMonth >> newDay >> newYear;
+                                }
                                 events[i].date = newMonth + "/" + newDay + "/" + newYear;
                                 events[i].month = newMonth;
                                 events[i].day = newDay;
                                 events[i].year = newYear;
                             }
                             else if(editChoice == "Time" || editChoice == "time") {
+
                                 cout << "Enter new time (HH:MM): " << endl;
                                 string newTime;
                                 cin >> newTime;
+                                while (checkEventOverlap(events[i].month, events[i].day, events[i].year, newTime)) {
+                                    cout << "Time slot is taken, enter a new time (HH:MM): " << endl;
+                                    cin >> newTime;
+                                }
                                 events[i].time = newTime;
                             }
                             else if (editChoice == "Exit" || editChoice == "exit") {
