@@ -44,7 +44,7 @@
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
-    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>v145</PlatformToolset>
     <CLRSupport>true</CLRSupport>
@@ -84,6 +84,7 @@
     <Link>
       <AdditionalDependencies />
       <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
@@ -131,7 +132,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\EventTracker.cpp" />
     <ClCompile Include="..\EventTrackerTests.cpp" />
     <ClCompile Include="..\Functions.cpp" />
     <ClCompile Include="MyForm.cpp" />

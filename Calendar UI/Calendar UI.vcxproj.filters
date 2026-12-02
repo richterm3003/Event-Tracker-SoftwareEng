@@ -18,9 +18,6 @@
     <ClCompile Include="MyForm.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\EventTracker.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="..\EventTrackerTests.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

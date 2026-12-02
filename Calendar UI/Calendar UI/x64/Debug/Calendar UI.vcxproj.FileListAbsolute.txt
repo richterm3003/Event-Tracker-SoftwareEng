@@ -1,0 +1,3 @@
+C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\Calendar UI\x64\Debug\Calendar UI.vcxproj.AssemblyReference.cache
+C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\Calendar UI\x64\Debug\CalendarUI.MyForm.resources
+C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\Calendar UI\x64\Debug\Calendar UI.vcxproj.GenerateResource.cache

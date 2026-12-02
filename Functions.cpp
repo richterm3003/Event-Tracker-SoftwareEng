@@ -103,7 +103,6 @@ void createEvent()
     getline(cin, eventDescription);
     std::cout << "Event '" << eventName << "' has been created." << std::endl;
     events.push_back({eventName, eventDate, eventDay, eventMonth, eventYear, eventTime, eventDescription});
-    mainMenu();
 }
 void listEvents()
 {
@@ -172,7 +171,6 @@ bool swapped = true;
             {
                 cout << "Event: " << event.name << ", Date: " << event.date << ", Time: " << event.time << ", Description: " << shortenDescription(event.description) << endl;
             }
-            sortEvents();
         }
 
 void sortNames() {
@@ -189,18 +187,16 @@ void sortNames() {
                         {
                             cout << "Event: " << events[i].name << ", Date: " << events[i].date << ", Time: " << events[i].time << ", Description: " << events[i].description << endl;
                             found = true;
-                            sortEvents();
                         }
-                        
                     }
                     if(!found)
                     {
                         cout << "Event not found." << endl;
-                        sortEvents();
                     }
                 }
 void sortEvents() {
-
+    while (true)
+    {
         cout << "Sort Events by 'Date' or 'Name'?, 'Edit' an event, 'Delete' an event, or 'Exit' to return to the main menu." << endl;
         string input;
         cin >> input;
@@ -216,19 +212,6 @@ void sortEvents() {
         }
         else if(input == "Edit" || input == "edit")
         {
-            editEvent();
-        }
-        else if(input == "Delete" || input == "delete")
-        {
-            deleteEvent();
-        }
-        else if(input == "Exit" || input == "exit")
-        {
-            cout << "Back to main menu..." << endl;
-            mainMenu();
-        }
-        else if(input == "Edit" || input == "edit")
-        {
             cout << "Editing an event..." << endl;
             editEvent();
         }
@@ -240,53 +223,51 @@ void sortEvents() {
         else if(input == "Exit" || input == "exit")
         {
             cout << "Back to main menu..." << endl;
-            mainMenu();
+            return;
         }
-        else 
+        else
         {
             cout << "Invalid input. Please try again." << endl;
-            sortEvents();
         }
+    }
 }
 
 
-void mainMenu() 
+void mainMenu()
 {
-    while(events.empty())
+    if (events.empty())
     {
-    events.push_back({"Test1", "02/02/2027", "02", "02", "2027", "12:00", "This is a test event."});
-    events.push_back({"Test2", "02/02/2026", "02", "02", "2026", "12:00", "This is another test event."});
-    events.push_back({"Test3", "02/01/2026", "02", "01", "2026", "12:30", "This is a test event to check that the 32 character limit is working for listing events but not for specific search. BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH."});
-    events.push_back({"Test4", "02/01/2026", "02", "01", "2026", "12:00", "This is a fourth test event."});
-    events.push_back({"Test5", "03/01/2026", "03", "01", "2026", "02:30", "This is a fifth test event."});
-    }
-    std::cout << "Type 'Create' to make an event, 'List' to see all events, or 'Exit' to quit." << std::endl;
-    std::string input;
-    std::cin >> input;
-    if(input == "Create" || input == "create")
-    {
-        createEvent();
-        
-    }
-    else if(input == "List" || input == "list")
-    {
-        std::cout << "Listing all events..." << std::endl;
-
-        listEvents();
-        
-    }
-    else if(input == "Exit" || input == "exit")
-    {
-        std::cout << "Exiting the program." << std::endl;
-        return;
-    }
-    else
-    {
-        std::cout << "Invalid input. Please try again." << std::endl;
-        mainMenu();
+        events.push_back({"Test1", "02/02/2027", "02", "02", "2027", "12:00", "This is a test event."});
+        events.push_back({"Test2", "02/02/2026", "02", "02", "2026", "12:00", "This is another test event."});
+        events.push_back({"Test3", "02/01/2026", "02", "01", "2026", "12:30", "This is a test event to check that the 32 character limit is working for listing events but not for specific search. BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH BLAH."});
+        events.push_back({"Test4", "02/01/2026", "02", "01", "2026", "12:00", "This is a fourth test event."});
+        events.push_back({"Test5", "03/01/2026", "03", "01", "2026", "02:30", "This is a fifth test event."});
     }
 
-
+    while (true)
+    {
+        std::cout << "Type 'Create' to make an event, 'List' to see all events, or 'Exit' to quit." << std::endl;
+        std::string input;
+        std::cin >> input;
+        if(input == "Create" || input == "create")
+        {
+            createEvent();
+        }
+        else if(input == "List" || input == "list")
+        {
+            std::cout << "Listing all events..." << std::endl;
+            listEvents();
+        }
+        else if(input == "Exit" || input == "exit")
+        {
+            std::cout << "Exiting the program." << std::endl;
+            return;
+        }
+        else
+        {
+            std::cout << "Invalid input. Please try again." << std::endl;
+        }
+    }
 }
 
 string toLowerCase(string str) {

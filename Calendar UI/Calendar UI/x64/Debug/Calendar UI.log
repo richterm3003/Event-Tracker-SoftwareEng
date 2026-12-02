@@ -1,1 +1,2 @@
-﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\NuGet\18.0\Microsoft.NuGet.targets(198,5): error : No targets could be found in the assets file. Make sure you have "RuntimeIdentifiers" property in your project file.
+﻿  EventTrackerTests.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Calendar UI.vcxproj -> C:\Users\bastj8645\source\repos\Event-Tracker-SoftwareEng\Calendar UI\x64\Debug\Calendar UI.exe

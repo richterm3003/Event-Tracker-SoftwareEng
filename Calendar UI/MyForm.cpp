@@ -14,5 +14,4 @@ void main(cli::array<System::String^>^ args)
 	CalendarUI::MyForm form;
 	Application::Run(% form);
 
-	listEvents();
 }
